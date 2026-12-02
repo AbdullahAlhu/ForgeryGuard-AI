@@ -1,0 +1,29 @@
+{
+  "model": "M5 ResNet18UNet",
+  "device": "CPU",
+  "input_shape": [
+    1,
+    3,
+    256,
+    256
+  ],
+  "benchmark_scope": "model inference only",
+  "results": {
+    "TorchScript": {
+      "warmup_runs": 10,
+      "timed_runs": 200,
+      "mean_ms": 30.189,
+      "median_ms": 29.848,
+      "p95_ms": 31.903,
+      "fps": 33.125
+    },
+    "ONNX": {
+      "warmup_runs": 10,
+      "timed_runs": 200,
+      "mean_ms": 17.484,
+      "median_ms": 17.388,
+      "p95_ms": 19.152,
+      "fps": 57.196
+    }
+  }
+}

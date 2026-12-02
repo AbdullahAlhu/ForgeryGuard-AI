@@ -1,0 +1,15 @@
+{
+  "sample": "0_000000000071.tif",
+  "input_shape": [
+    1,
+    3,
+    256,
+    256
+  ],
+  "max_absolute_difference": 1.0967254638671875e-05,
+  "mean_absolute_difference": 1.559750671731308e-06,
+  "allclose": true,
+  "binary_mask_agreement": 1.0,
+  "torchscript_positive_pixels": 0,
+  "onnx_positive_pixels": 0
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "image": "0_000000000071.tif",
+    "pt_boxes": 0,
+    "onnx_boxes": 0,
+    "matches": []
+  },
+  {
+    "image": "0_000000003764.tif",
+    "pt_boxes": 1,
+    "onnx_boxes": 2,
+    "matches": [
+      {
+        "pt_conf": 0.43753892183303833,
+        "onnx_conf": 0.7679371237754822,
+        "box_iou": 0.9550897479057312
+      }
+    ]
+  },
+  {
+    "image": "0_000000004622.tif",
+    "pt_boxes": 1,
+    "onnx_boxes": 1,
+    "matches": [
+      {
+        "pt_conf": 0.9471038579940796,
+        "onnx_conf": 0.9445488452911377,
+        "box_iou": 0.9958590865135193
+      }
+    ]
+  },
+  {
+    "image": "0_000000009041.tif",
+    "pt_boxes": 1,
+    "onnx_boxes": 1,
+    "matches": [
+      {
+        "pt_conf": 0.3327861726284027,
+        "onnx_conf": 0.34863319993019104,
+        "box_iou": 0.9027644395828247
+      }
+    ]
+  },
+  {
+    "image": "0_000000009170.tif",
+    "pt_boxes": 0,
+    "onnx_boxes": 1,
+    "matches": []
+  }
+]

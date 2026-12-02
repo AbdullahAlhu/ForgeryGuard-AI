@@ -1,0 +1,25 @@
+{
+  "model": "M4 YOLO11n",
+  "device": "CPU",
+  "system": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "input_image": "0_000000004622.tif",
+  "results": {
+    "PyTorch": {
+      "warmup_runs": 10,
+      "timed_runs": 200,
+      "mean_ms": 36.842,
+      "median_ms": 36.188,
+      "p95_ms": 42.704,
+      "fps": 27.143
+    },
+    "ONNX": {
+      "warmup_runs": 10,
+      "timed_runs": 200,
+      "mean_ms": 29.78,
+      "median_ms": 29.49,
+      "p95_ms": 32.487,
+      "fps": 33.58
+    }
+  }
+}
